@@ -2,7 +2,9 @@
 let L=[];
 const KEY="idovonal-v1",$=s=>document.querySelector(s);
 const key=i=>L[i][3]||(L[i][0]+"-"+L[i][1]).toLowerCase().replace(/[^a-z0-9]+/g,"-");
-let state={},filter="",locked=false;
+const type=i=>L[i][2]?"series":/One-Shot|Werewolf by Night|Holiday Special|One Last Kill/.test(L[i][0])?"special":"film";
+const TYPE={film:"film",series:"sorozat",special:"speciális"};
+let kind="",state={},filter="",locked=false;
 try{state=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){locked=true}
 const get=i=>state[key(i)]||{s:"none",ep:0,h:[]};
 const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
@@ -27,10 +29,10 @@ function render(){
  else{const n=L[i][2],d=all[i];nx.append(el("b",L[i][0]),btn(n?`${d.ep+1}. rész kész`:"Megnéztem",()=>set(i,n?d.ep+1:0,"done"),"red"))}
  const q=$("#q").value.toLowerCase();
  $("#list").replaceChildren(...L.map(([t,y,n],i)=>{
-  const d=all[i];if(filter&&d.s!==filter||!t.toLowerCase().includes(q))return null;
-  const row=el("div",null,"it "+d.s),dot=btn(d.s==="done"?"✓":"",()=>cycle(i),"dot");
+  const d=all[i];if(filter&&d.s!==filter||kind&&type(i)!==kind||!t.toLowerCase().includes(q))return null;
+  const row=el("div",null,"it "+d.s),dot=btn("",()=>cycle(i),"dot "+type(i));
   dot.setAttribute("aria-label",t+": állapot váltása");
-  row.append(dot,el("h3",t),el("small",y+(n?`, ${d.ep} / ${n} rész`:", film")+(d.s==="prog"?", folyamatban":"")));
+  row.append(dot,el("h3",(i+1)+". "+t),el("small",y+(n?`, ${d.ep} / ${n} rész`:", "+TYPE[type(i)])+(d.s==="prog"?", folyamatban":"")));
   if(n){const box=el("div",null,"ep"),seg=el("div",null,"seg");for(let k=0;k<n;k++)seg.append(el("i",null,k<d.ep?"f":""));
    box.append(btn("−",()=>set(i,d.ep-1,"none")),seg,btn("+1",()=>set(i,d.ep+1,"prog")));row.append(box)}
   return row}).filter(Boolean));
@@ -40,6 +42,7 @@ function render(){
  if(!h.length)$("#log").append(el("p","Jelölj meg egy címet, és itt megjelenik.","m"));
 }
 [["","Mind"],["none","Még nem láttam"],["prog","Folyamatban"],["done","Láttam"]].forEach(([v,x],k)=>{const b=btn(x,()=>{filter=v;[...$("#chips").children].forEach(c=>c.classList.toggle("on",c===b));render()},k?"":"on");$("#chips").append(b)});
+[["","Minden típus"],["film","Filmek"],["series","Sorozatok"],["special","Speciális"]].forEach(([v,x],k)=>{const b=btn(x,()=>{kind=v;[...$("#types").children].forEach(c=>c.classList.toggle("on",c===b));render()},k?"":"on");$("#types").append(b)});
 ["Lista","Napló","Mentés"].forEach((x,k)=>{const b=btn(x,()=>{[0,1,2].forEach(j=>$("#v"+j).hidden=j!==k);[...$("nav").children].forEach(c=>c.classList.toggle("on",c===b));scrollTo(0,0)},k?"":"on");$("nav").append(b)});
 $("#q").oninput=render;
 $("#exp").onclick=async()=>{
