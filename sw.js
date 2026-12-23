@@ -1,4 +1,4 @@
-const C="idovonal-v1",F=["./","index.html","app.js","manifest.json","icon-180.png","icon-192.png","icon-512.png"];
+const C="mcu-v2",F=["./","index.html","app.js","list.json","manifest.json","icon-180.png","icon-192.png","icon-512.png"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(self.clients.claim()));
 // hálózat először (frissítések), offline esetén gyorsítótár
