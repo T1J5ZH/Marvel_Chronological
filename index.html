@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="hu"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Idővonal</title>
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#08080A"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+:root{color-scheme:dark;--bg:#08080A;--s:#151519;--l:#27272E;--fg:#F4F4F6;--m:#8B8B96;--r:#ED1D24}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.35 -apple-system,BlinkMacSystemFont,system-ui,Roboto,sans-serif}
+main{max-width:620px;margin:auto;padding:calc(env(safe-area-inset-top) + 20px) 18px calc(env(safe-area-inset-bottom) + 96px)}
+button,input{font:inherit;color:inherit;border:0;background:var(--s);border-radius:14px;padding:11px 14px}
+button{cursor:pointer}:focus-visible{outline:2px solid var(--r);outline-offset:2px}
+h1{font-size:34px;letter-spacing:-.03em;margin:0 0 18px}
+#hero{display:flex;gap:18px;align-items:center;margin-bottom:22px}
+#ring{width:92px;height:92px;flex:none;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:21px;background:radial-gradient(var(--bg) 62%,transparent 63%),conic-gradient(var(--r) var(--p,0%),var(--l) 0)}
+#next b{display:block;font-size:19px;margin:2px 0 8px}small,.m{color:var(--m);font-size:13px}
+.red{background:var(--r);color:#fff;font-weight:600}
+#q{width:100%}
+#chips{display:flex;gap:6px;overflow-x:auto;margin:12px 0 18px}
+#chips button{white-space:nowrap;background:none;color:var(--m);padding:8px 13px}#chips button.on{background:var(--fg);color:var(--bg);font-weight:600}
+.it{position:relative;padding:0 0 22px 34px}
+.it:before{content:"";position:absolute;left:10px;top:24px;bottom:-2px;width:2px;background:var(--l)}
+.it.done:before{background:var(--r)}.it:last-child:before{display:none}
+.dot{position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;border:2px solid var(--l);background:var(--bg);padding:0;font-size:12px}
+.dot:after{content:"";position:absolute;inset:-12px}
+.prog .dot{border-color:var(--r);background:radial-gradient(var(--r) 40%,var(--bg) 45%)}
+.done .dot{background:var(--r);border-color:var(--r)}
+.it h3{margin:0;font-size:16px;font-weight:600}.done h3{color:var(--m)}
+.ep{display:flex;align-items:center;gap:8px;margin-top:10px}.ep button{min-width:44px}
+.seg{display:flex;gap:3px;flex:1}.seg i{height:4px;flex:1;border-radius:2px;background:var(--l)}.seg i.f{background:var(--r)}
+.log{padding:12px 0;border-bottom:1px solid var(--l)}
+.stack{display:grid;gap:10px}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:8px;padding:10px 12px calc(env(safe-area-inset-bottom) + 10px);background:rgba(8,8,10,.85);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+nav button{flex:1;max-width:160px;background:none;color:var(--m)}nav button.on{color:var(--fg);background:var(--s);font-weight:600}
+#toast{position:fixed;left:18px;right:18px;bottom:calc(env(safe-area-inset-bottom) + 84px);background:var(--fg);color:var(--bg);padding:12px;border-radius:14px;text-align:center}
+[hidden]{display:none!important}
+</style></head><body><main>
+<section id="v0"><h1>Idővonal</h1>
+<div id="hero"><div id="ring"></div><div id="next"></div></div>
+<input id="q" type="search" placeholder="Cím keresése" aria-label="Cím keresése">
+<div id="chips"></div><div id="list"></div></section>
+<section id="v1" hidden><h1>Napló</h1><div id="log"></div></section>
+<section id="v2" hidden><h1>Mentés</h1><div class="stack">
+<p class="m">Az adatok csak ezen a telefonon vannak. Időnként készíts mentést, és tedd a Fájlok vagy a Drive mappába.</p>
+<button class="red" id="exp">Mentés fájlba</button><button id="imp">Visszaállítás fájlból</button>
+<input id="file" type="file" accept=".json,application/json" hidden></div></section>
+</main><nav></nav><div id="toast" role="status" hidden></div>
+<script src="app.js"></script></body></html>
