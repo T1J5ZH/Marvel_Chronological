@@ -2,7 +2,8 @@
 let L=[];
 const KEY="idovonal-v1",$=s=>document.querySelector(s);
 const key=i=>L[i][3]||(L[i][0]+"-"+L[i][1]).toLowerCase().replace(/[^a-z0-9]+/g,"-");
-const type=i=>L[i][2]?"series":/One-Shot|Werewolf by Night|Holiday Special|One Last Kill/.test(L[i][0])?"special":"film";
+const full=i=>L[i][0]+(L[i][4]?" ("+L[i][4]+")":"");
+const type=i=>L[i][5]?L[i][5]:L[i][2]?"series":/One-Shot|Werewolf by Night|Holiday Special|One Last Kill/.test(L[i][0])?"special":"film";
 const TYPE={film:"film",series:"sorozat",special:"speciális"};
 let kind="",state={},filter="",locked=false;
 try{state=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){locked=true}
@@ -15,7 +16,7 @@ function set(i,ep,s){
  const n=L[i][2],o=get(i);
  if(n){ep=Math.max(0,Math.min(n,ep));s=ep===n?"done":ep?"prog":s==="prog"?"prog":"none"}else ep=0;
  const what=n&&s!=="none"?`${ep}/${n}. rész`:{none:"Nem láttam",prog:"Folyamatban",done:"Láttam"}[s];
- state[key(i)]={s,ep,h:[...o.h,{at:Date.now(),m:L[i][0]+": "+what}].slice(-30)};
+ state[key(i)]={s,ep,h:[...o.h,{at:Date.now(),m:full(i)+": "+what}].slice(-30)};
  persist();render();
 }
 const cycle=i=>{const s=get(i).s,n=L[i][2];const nx={none:"prog",prog:"done",done:"none"}[s];set(i,nx==="done"?n:nx==="none"?0:get(i).ep,nx)};
@@ -26,13 +27,13 @@ function render(){
  let i=all.findIndex(d=>d.s==="prog");if(i<0)i=all.findIndex(d=>d.s!=="done");
  const nx=$("#next");nx.replaceChildren(el("small",`${done} / ${L.length} megnézve`));
  if(i<0)nx.append(el("b","Mindent megnéztél"));
- else{const n=L[i][2],d=all[i];nx.append(el("b",L[i][0]),btn(n?`${d.ep+1}. rész kész`:"Megnéztem",()=>set(i,n?d.ep+1:0,"done"),"red"))}
+ else{const n=L[i][2],d=all[i];nx.append(el("b",full(i)),btn(n?`${d.ep+1}. rész kész`:"Megnéztem",()=>set(i,n?d.ep+1:0,"done"),"red"))}
  const q=$("#q").value.toLowerCase();
  $("#list").replaceChildren(...L.map(([t,y,n],i)=>{
   const d=all[i];if(filter&&d.s!==filter||kind&&type(i)!==kind||!t.toLowerCase().includes(q))return null;
   const row=el("div",null,"it "+d.s),dot=btn("",()=>cycle(i),"dot "+type(i));
   dot.setAttribute("aria-label",t+": állapot váltása");
-  row.append(dot,el("h3",(i+1)+". "+t),el("small",y+(n?`, ${d.ep} / ${n} rész`:", "+TYPE[type(i)])+(d.s==="prog"?", folyamatban":"")));
+  row.append(dot,el("h3",(i+1)+". "+t),el("small",(L[i][4]?L[i][4]+" · ":"")+y+(n?`, ${d.ep} / ${n} rész`:", "+TYPE[type(i)])+(d.s==="prog"?", folyamatban":"")));
   if(n){const box=el("div",null,"ep"),seg=el("div",null,"seg");for(let k=0;k<n;k++)seg.append(el("i",null,k<d.ep?"f":""));
    box.append(btn("−",()=>set(i,d.ep-1,"none")),seg,btn("+1",()=>set(i,d.ep+1,"prog")));row.append(box)}
   return row}).filter(Boolean));
