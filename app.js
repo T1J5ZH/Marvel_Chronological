@@ -79,7 +79,7 @@ function set(i,ep,s){
 const cycle=i=>{const d=get(i),n=L[i][2],s={none:"prog",prog:"done",done:"none"}[d.s];set(i,s==="done"?n:s==="none"?0:d.ep,s)};
 const extra=(i,p)=>{state[key(i)]={...get(i),...p};persist()};
 const current=()=>{let i=L.findIndex((_,j)=>get(j).s==="prog");return i<0?L.findIndex((_,j)=>get(j).s!=="done"):i};
-function jump(i){filter=kind="";$("#q").value=$("#status").value=$("#type").value="";render();$("#list").children[i].scrollIntoView({block:"start"})}
+function jump(i){filter=kind="";$("#order").value="";$("#q").value=$("#status").value=$("#type").value="";render();$("#list").children[i].scrollIntoView({block:"start"})}
 function item(i){
  const [t,y,n]=L[i],d=get(i),k=key(i),row=el("div",null,"it "+d.s),top=el("div",null,"row");
  const dot=btn("",()=>cycle(i),"dot"+(popped===k?" pop":""));
@@ -103,32 +103,50 @@ function render(){
  $("#ring").style.setProperty("--p",p+"%");$("#ring").textContent=p+"%";
  const i=current(),nx=$("#next"),group=x=>{const g=L.map((_,j)=>j).filter(j=>type(j)===x);return `${TYPE[x]} ${g.filter(j=>all[j].s==="done").length}/${g.length}`};
  nx.replaceChildren(el("small",["film","series","special"].map(group).join(" · ")));
- if(i<0)nx.append(el("b","Mindent megnéztél"));
+ if(i<0)nx.append(el("b","Végigértél az idővonalon. Szép munka!"));
  else{const n=L[i][2];nx.append(el("b",full(i)),btn(n?`${all[i].ep+1}. rész kész`:"Megnéztem",()=>set(i,n?all[i].ep+1:0,"done"),"red"),btn("Ugrás ide",()=>jump(i),"alt"))}
  const q=$("#q").value.toLowerCase();
- $("#list").replaceChildren(...L.map((x,j)=>(filter&&all[j].s!==filter||kind&&type(j)!==kind||!x[0].toLowerCase().includes(q))?null:item(j)).filter(Boolean));
- if(!$("#list").children.length)$("#list").append(el("p","Nincs ilyen cím. Válassz másik szűrőt.","m"));
+ const ids=L.map((_,j)=>j);if($("#order").value)ids.sort((a,b)=>L[a][1]-L[b][1]||a-b);
+ $("#list").removeAttribute("aria-busy");
+ $("#list").replaceChildren(...ids.filter(j=>!(filter&&all[j].s!==filter||kind&&type(j)!==kind||!L[j][0].toLowerCase().includes(q))).map(item));
+ if(!$("#list").children.length)$("#list").append(el("p","Ezt még a TVA sem találja. Próbálj más címet vagy szűrőt.","m"));
  const h=all.flatMap(d=>d.h).sort((a,b)=>b.at-a.at).slice(0,200);
  $("#log").replaceChildren(...h.map(e=>{const r=el("div",e.m,"log");r.append(el("br"),el("small",new Date(e.at).toLocaleString("hu-HU")));return r}));
 }
-["Lista","Napló","Mentés"].forEach((x,k)=>{const b=btn(x,()=>{[0,1,2].forEach(j=>$("#v"+j).hidden=j!==k);[...$("nav").children].forEach(c=>c.classList.toggle("on",c===b));scrollTo(0,0)},k?"":"on");$("nav").append(b)});
+$("nav").setAttribute("role","tablist");
+["Lista","Előzmények","Mentés"].forEach((x,k)=>{const b=btn(x,()=>{[0,1,2].forEach(j=>$("#v"+j).hidden=j!==k);[...$("nav").children].forEach(c=>{c.classList.toggle("on",c===b);c.setAttribute("aria-selected",c===b)});scrollTo(0,0)},k?"":"on");b.setAttribute("role","tab");b.setAttribute("aria-controls","v"+k);b.setAttribute("aria-selected",!k);$("nav").append(b)});
 $("#q").oninput=render;
 $("#status").onchange=e=>{filter=e.target.value;render()};
 $("#type").onchange=e=>{kind=e.target.value;render()};
 filter=$("#status").value;kind=$("#type").value;
+const BK="mcu-mentes",ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
+const lastBackup=()=>{const d=+ls(BK);$("#last").textContent=d?"Utolsó mentés: "+new Date(d).toLocaleString("hu-HU"):"Még nem készült mentés."};
+const saved=()=>{ls(BK,Date.now());lastBackup();toast("Mentés elkészült. A haladásod biztonságban.")};
 $("#exp").onclick=async()=>{
- const name="idovonal-mentes-"+new Date().toISOString().slice(0,10)+".json",f=new File([JSON.stringify(state)],name,{type:"application/json"});
- if(navigator.canShare?.({files:[f]})){try{await navigator.share({files:[f]});return}catch(e){if(e.name==="AbortError")return}}
- const a=el("a");a.href=URL.createObjectURL(f);a.download=name;a.click();
+ const name="mcu-mentes-"+new Date().toISOString().slice(0,10)+".json",f=new File([JSON.stringify(state)],name,{type:"application/json"});
+ if(navigator.canShare?.({files:[f]})){try{await navigator.share({files:[f]});return saved()}catch(e){if(e.name==="AbortError")return}}
+ const a=el("a");a.href=URL.createObjectURL(f);a.download=name;a.click();saved();
 };
 $("#imp").onclick=()=>$("#file").click();
+const stamp=v=>v?.h?.at(-1)?.at||0;
+let incoming;
 $("#file").onchange=async e=>{
  try{const d=JSON.parse(await e.target.files[0].text());
-  const ok=d&&typeof d==="object"&&Object.values(d).every(v=>["none","prog","done"].includes(v.s)&&Number.isInteger(v.ep)&&Array.isArray(v.h));
-  if(!ok)throw 0;state=d;locked=false;persist();render();toast("Visszaállítva")}
+  if(!(d&&typeof d==="object"&&Object.values(d).every(v=>["none","prog","done"].includes(v.s)&&Number.isInteger(v.ep)&&Array.isArray(v.h))))throw 0;
+  incoming=d;$("#dlg").returnValue="";$("#dlg").showModal()}
  catch(x){toast("Ez nem ennek az appnak a mentésfájlja.")}
  e.target.value="";
 };
+$("#dlg").onclose=()=>{const m=$("#dlg").returnValue;if(!m)return;
+ if(m==="replace")state=incoming;else for(const[k,v]of Object.entries(incoming))if(!state[k]||stamp(v)>stamp(state[k]))state[k]=v;
+ locked=false;if(persist()){render();toast("Mentés betöltve.")}};
+lastBackup();
+$("#order").onchange=render;
+const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
+$("#warn").hidden=!!standalone;
+$("#ios").hidden=standalone||!(/iPhone|iPad|iPod/.test(navigator.userAgent));
+let prompt_;addEventListener("beforeinstallprompt",e=>{e.preventDefault();prompt_=e;$("#inst").hidden=false});
+$("#inst").onclick=async()=>{await prompt_.prompt();$("#inst").hidden=true};
 function load(){fetch("list.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{L=d;render()}).catch(()=>$("#list").replaceChildren(el("p","A lista nem tölthető be. Ellenőrizd az internetkapcsolatot."),btn("Újrapróbálás",load,"red")))}
 load();
 navigator.storage?.persist?.();
