@@ -32,6 +32,19 @@ nav button{flex:1;max-width:160px;background:none}nav .on{background:var(--s)}
 @media(min-width:900px){main{max-width:1040px}#v0:not([hidden]){display:grid;grid-template-columns:340px 1fr;gap:0 28px;align-items:start}#side{position:sticky;top:16px}#bar{position:static}}
 @media(max-width:899px){#side{display:contents}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* glass */
+:root{--s:rgba(255,255,255,.07);--l:rgba(255,255,255,.11);--edge:rgba(255,255,255,.12);--blur:blur(24px) saturate(160%)}
+body{background:#000}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(60% 40% at 0 0,rgba(230,36,41,.28),transparent 70%),radial-gradient(55% 45% at 100% 55%,rgba(70,90,200,.18),transparent 70%)}
+#hero,nav,#bar input,#bar select,.it{border:1px solid var(--edge);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+#hero{background:linear-gradient(135deg,rgba(255,255,255,.11),rgba(255,255,255,.04));box-shadow:0 8px 32px rgba(0,0,0,.35),inset 0 1px 0 var(--edge)}
+#ring{background:radial-gradient(#151517 62%,transparent 64%),conic-gradient(var(--r) var(--p),var(--l) 0)}
+.it{background:rgba(255,255,255,.045);border-radius:16px;padding:8px 10px;margin-bottom:6px;-webkit-backdrop-filter:none;backdrop-filter:none}
+#bar{background:rgba(0,0,0,.55);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);margin:0 -6px;padding-left:6px;padding-right:6px;border-radius:0 0 18px 18px}
+nav{left:14px;right:14px;max-width:460px;margin:auto;bottom:calc(env(safe-area-inset-bottom) + 10px);padding:6px;border-radius:999px;background:rgba(30,30,32,.55)}
+nav button{border-radius:999px}
+select option{background:#1c1c1e;color:#f5f5f7}
+@media(min-width:900px){#bar{background:none;-webkit-backdrop-filter:none;backdrop-filter:none}}
 </style></head><body><main>
 <section id="v0"><div id="side"><h1>MCU Chronological Order</h1><div id="hero"><div id="ring"></div><div id="next"></div></div>
 <div id="bar"><input id="q" type="search" placeholder="Cím keresése" aria-label="Cím keresése">
