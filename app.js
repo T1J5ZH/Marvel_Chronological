@@ -60,50 +60,62 @@ const ICONS=[
 ];
 const icon=t=>ICONS.find(([r])=>r.test(t))?.[1];
 const TYPE={film:"film",series:"sorozat",special:"speciális"};
-let kind="",state={},filter="",locked=false;
+let kind="",state={},filter="",locked=false,popped="";
+const open=new Set();
 try{state=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){locked=true}
 const get=i=>state[key(i)]||{s:"none",ep:0,h:[]};
 const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
 const btn=(x,f,c)=>{const b=el("button",x,c);b.onclick=f;return b};
-let tm;function toast(m){const t=$("#toast");t.textContent=m;t.hidden=false;clearTimeout(tm);tm=setTimeout(()=>t.hidden=true,3000)}
-function persist(){try{if(locked)throw 0;localStorage.setItem(KEY,JSON.stringify(state))}catch(e){toast("A mentés nem sikerült. Zárd be, majd nyisd meg újra az appot.")}}
+let tm;function toast(m,undo){const t=$("#toast");t.replaceChildren(el("span",m));if(undo)t.append(btn("Visszavonás",()=>{t.hidden=true;undo()}));t.hidden=false;clearTimeout(tm);tm=setTimeout(()=>t.hidden=true,6000)}
+function persist(){try{if(locked)throw 0;localStorage.setItem(KEY,JSON.stringify(state));return true}catch(e){toast("A mentés nem sikerült. Nyisd meg újra az appot.");return false}}
 function set(i,ep,s){
- const n=L[i][2],o=get(i);
+ const n=L[i][2],o=get(i),k=key(i),old=state[k];
  if(n){ep=Math.max(0,Math.min(n,ep));s=ep===n?"done":ep?"prog":s==="prog"?"prog":"none"}else ep=0;
  const what=n&&s!=="none"?`${ep}/${n}. rész`:{none:"Nem láttam",prog:"Folyamatban",done:"Láttam"}[s];
- state[key(i)]={s,ep,h:[...o.h,{at:Date.now(),m:full(i)+": "+what}].slice(-30)};
- persist();render();
+ state[k]={...o,s,ep,h:[...o.h,{at:Date.now(),m:full(i)+": "+what}].slice(-30)};
+ popped=k;const ok=persist();render();popped="";
+ if(ok)toast(full(i)+": "+what,()=>{old?state[k]=old:delete state[k];persist();render()});
 }
-const cycle=i=>{const s=get(i).s,n=L[i][2];const nx={none:"prog",prog:"done",done:"none"}[s];set(i,nx==="done"?n:nx==="none"?0:get(i).ep,nx)};
-const fmt=a=>new Date(a).toLocaleString("hu-HU",{dateStyle:"medium",timeStyle:"short"});
+const cycle=i=>{const d=get(i),n=L[i][2],s={none:"prog",prog:"done",done:"none"}[d.s];set(i,s==="done"?n:s==="none"?0:d.ep,s)};
+const extra=(i,p)=>{state[key(i)]={...get(i),...p};persist()};
+const current=()=>{let i=L.findIndex((_,j)=>get(j).s==="prog");return i<0?L.findIndex((_,j)=>get(j).s!=="done"):i};
+function jump(i){filter=kind="";$("#q").value=$("#status").value=$("#type").value="";render();$("#list").children[i].scrollIntoView({block:"start"})}
+function item(i){
+ const [t,y,n]=L[i],d=get(i),k=key(i),row=el("div",null,"it "+d.s),top=el("div",null,"row");
+ const dot=btn("",()=>cycle(i),"dot"+(popped===k?" pop":""));
+ const ic=icon(t);if(ic)dot.style.backgroundImage=`url("icons/${ic}.svg")`;
+ dot.setAttribute("aria-label",t+": állapot váltása");
+ const head=btn(null,()=>{open.has(k)?open.delete(k):open.add(k);render()},"title");
+ head.setAttribute("aria-expanded",open.has(k));
+ head.append(el("b",(i+1)+". "+t),el("small",(L[i][4]?L[i][4]+" · ":"")+y+" · "+(n?`${d.ep} / ${n} rész`:TYPE[type(i)])+(d.r?" · "+"★".repeat(d.r):"")));
+ if(n){const tr=el("span",null,"track"),f=el("i");f.style.width=d.ep/n*100+"%";tr.append(f);head.append(tr)}
+ top.append(dot,head);row.append(top);
+ if(open.has(k)){const m=el("div",null,"more");
+  if(n){const e=el("div",null,"eps");for(let x=1;x<=n;x++)e.append(btn(x,()=>set(i,d.ep===x?x-1:x,"none"),x<=d.ep?"f":""));m.append(e)}
+  const r=el("select");r.setAttribute("aria-label","Értékelés");for(let x=0;x<=5;x++)r.add(new Option(x?"★".repeat(x):"Nincs értékelés",x));r.value=d.r||0;r.onchange=()=>{extra(i,{r:+r.value});render()};
+  const note=el("textarea");note.placeholder="Megjegyzés";note.value=d.n||"";note.oninput=()=>extra(i,{n:note.value});
+  m.append(r,note);row.append(m)}
+ return row;
+}
 function render(){
- const all=L.map((_,i)=>get(i)),done=all.filter(d=>d.s==="done").length,p=Math.round(done/(L.length||1)*100);
+ if(!L.length)return;
+ const all=L.map((_,i)=>get(i)),done=all.filter(d=>d.s==="done").length,p=Math.round(done/L.length*100);
  $("#ring").style.setProperty("--p",p+"%");$("#ring").textContent=p+"%";
- let i=all.findIndex(d=>d.s==="prog");if(i<0)i=all.findIndex(d=>d.s!=="done");
- const nx=$("#next");nx.replaceChildren(el("small",`${done} / ${L.length} megnézve`));
+ const i=current(),nx=$("#next"),group=x=>{const g=L.map((_,j)=>j).filter(j=>type(j)===x);return `${TYPE[x]} ${g.filter(j=>all[j].s==="done").length}/${g.length}`};
+ nx.replaceChildren(el("small",["film","series","special"].map(group).join(" · ")));
  if(i<0)nx.append(el("b","Mindent megnéztél"));
- else{const n=L[i][2],d=all[i];nx.append(el("b",full(i)),btn(n?`${d.ep+1}. rész kész`:"Megnéztem",()=>set(i,n?d.ep+1:0,"done"),"red"))}
+ else{const n=L[i][2];nx.append(el("b",full(i)),btn(n?`${all[i].ep+1}. rész kész`:"Megnéztem",()=>set(i,n?all[i].ep+1:0,"done"),"red"),btn("Ugrás ide",()=>jump(i),"alt"))}
  const q=$("#q").value.toLowerCase();
- $("#list").replaceChildren(...L.map(([t,y,n],i)=>{
-  const d=all[i];if(filter&&d.s!==filter||kind&&type(i)!==kind||!t.toLowerCase().includes(q))return null;
-  const row=el("div",null,"it "+d.s),dot=btn("",()=>cycle(i),"dot "+type(i));
-  const ic=icon(t);if(ic){dot.classList.add("art");dot.style.backgroundImage=`url("icons/${ic}.svg")`}
-  dot.setAttribute("aria-label",t+": "+({none:"nem láttam",prog:"folyamatban",done:"láttam"})[d.s]+", állapot váltása");
-  row.append(dot,el("h3",(i+1)+". "+t),el("small",(L[i][4]?L[i][4]+" · ":"")+y+(n?`, ${d.ep} / ${n} rész`:", "+TYPE[type(i)])+(d.s==="prog"?", folyamatban":"")));
-  if(n){const box=el("div",null,"ep"),seg=el("div",null,"seg");for(let k=0;k<n;k++)seg.append(el("i",null,k<d.ep?"f":""));
-   box.append(btn("−",()=>set(i,d.ep-1,"none")),seg,btn("+1",()=>set(i,d.ep+1,"prog")));row.append(box)}
-  return row}).filter(Boolean));
+ $("#list").replaceChildren(...L.map((x,j)=>(filter&&all[j].s!==filter||kind&&type(j)!==kind||!x[0].toLowerCase().includes(q))?null:item(j)).filter(Boolean));
  if(!$("#list").children.length)$("#list").append(el("p","Nincs ilyen cím. Válassz másik szűrőt.","m"));
  const h=all.flatMap(d=>d.h).sort((a,b)=>b.at-a.at).slice(0,200);
- $("#log").replaceChildren(...h.map(e=>{const r=el("div",e.m,"log");r.append(el("br"),el("small",fmt(e.at)));return r}));
- if(!h.length)$("#log").append(el("p","Jelölj meg egy címet, és itt megjelenik.","m"));
+ $("#log").replaceChildren(...h.map(e=>{const r=el("div",e.m,"log");r.append(el("br"),el("small",new Date(e.at).toLocaleString("hu-HU")));return r}));
 }
-$("#status").onchange=e=>{filter=e.target.value;render()};
-$("#type").onchange=e=>{kind=e.target.value;render()};
-// a böngésző visszaállíthatja a korábbi választást, a szűrő kövesse
-filter=$("#status").value;kind=$("#type").value;
 ["Lista","Napló","Mentés"].forEach((x,k)=>{const b=btn(x,()=>{[0,1,2].forEach(j=>$("#v"+j).hidden=j!==k);[...$("nav").children].forEach(c=>c.classList.toggle("on",c===b));scrollTo(0,0)},k?"":"on");$("nav").append(b)});
 $("#q").oninput=render;
+$("#status").onchange=e=>{filter=e.target.value;render()};
+$("#type").onchange=e=>{kind=e.target.value;render()};
+filter=$("#status").value;kind=$("#type").value;
 $("#exp").onclick=async()=>{
  const name="idovonal-mentes-"+new Date().toISOString().slice(0,10)+".json",f=new File([JSON.stringify(state)],name,{type:"application/json"});
  if(navigator.canShare?.({files:[f]})){try{await navigator.share({files:[f]});return}catch(e){if(e.name==="AbortError")return}}
@@ -117,6 +129,7 @@ $("#file").onchange=async e=>{
  catch(x){toast("Ez nem ennek az appnak a mentésfájlja.")}
  e.target.value="";
 };
-fetch("list.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{L=d;render()}).catch(()=>toast("A lista nem tölthető be. Csatlakozz az internethez."));
+function load(){fetch("list.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{L=d;render()}).catch(()=>$("#list").replaceChildren(el("p","A lista nem tölthető be. Ellenőrizd az internetkapcsolatot."),btn("Újrapróbálás",load,"red")))}
+load();
 navigator.storage?.persist?.();
-if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js");
+if("serviceWorker"in navigator){const had=navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener("controllerchange",()=>{if(had)$("#upd").hidden=false});navigator.serviceWorker.register("sw.js").then(r=>r.update()).catch(()=>{})}
