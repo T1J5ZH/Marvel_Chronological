@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c17"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#2E060A"/>
+  <g clip-path="url(#c17)">
+
+    <!-- Sculpted Daredevil helmet shell -->
+    <path d="M44,128 C38,76 58,34 100,34 C142,34 162,76 156,128 L142,168 L124,142 C110,136 90,136 76,142 L58,168 Z" fill="#BD1622"/>
+    <!-- Darker cowl nose/brow shadow facet -->
+    <path d="M100,34 C142,34 162,76 156,128 L142,168 L124,142 C110,136 104,136 100,136 Z" fill="#920E18"/>
+    <!-- Twin sharp curved devil horns -->
+    <path d="M62,56 C58,34 52,22 46,16 C64,26 76,40 82,56 Z" fill="#E02836" stroke="#180305" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M138,56 C142,34 148,22 154,16 C136,26 124,40 118,56 Z" fill="#E02836" stroke="#180305" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Exposed lower chin/jaw opening -->
+    <path d="M72,138 C86,132 114,132 128,138 L122,174 C108,184 92,184 78,174 Z" fill="#1C0A0C"/>
+    <!-- Sculpted brow ridge & intense red glowing eye slits -->
+    <path d="M52,92 L92,102 L100,98 L108,102 L148,92" fill="none" stroke="#180305" stroke-width="5" stroke-linejoin="round"/>
+    <polygon points="56,101 90,108 86,117 60,113" fill="#FF4D5A" stroke="#180305" stroke-width="3.5" stroke-linejoin="round"/>
+    <polygon points="144,101 110,108 114,117 140,113" fill="#FF4D5A" stroke="#180305" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Nose guard bridge -->
+    <polygon points="94,100 106,100 108,132 92,132" fill="#820B14"/>
+
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#BD1622" stroke-width="5.5"/>
+</svg>

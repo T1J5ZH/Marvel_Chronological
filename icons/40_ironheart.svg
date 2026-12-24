@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c40"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#1A1E2E"/>
+  <g clip-path="url(#c40)">
+
+    <!-- Outer subtle metallic housing ring -->
+    <circle cx="100" cy="100" r="76" fill="none" stroke="#475569" stroke-width="4" stroke-dasharray="28 14"/>
+    <!-- Sculpted outer crimson/silver heart armor casing -->
+    <path d="M100,162 C68,136 36,110 36,76 C36,52 54,36 74,36 C86,36 95,44 100,54 C105,44 114,36 126,36 C146,36 164,52 164,76 C164,110 132,136 100,162 Z" fill="#D62848" stroke="#DCE4EC" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Glowing inner ice-cyan heart arc reactor core -->
+    <path d="M100,144 C76,124 54,104 54,78 C54,62 66,52 78,52 C88,52 96,58 100,68 C104,58 112,52 122,52 C134,52 146,62 146,78 C146,104 124,124 100,144 Z" fill="#38BDF8"/>
+    <path d="M100,128 C84,114 68,98 68,80 C68,70 76,64 84,64 C92,64 97,70 100,76 C103,70 108,64 116,64 C124,64 132,70 132,80 C132,98 116,114 100,128 Z" fill="#E0F7FF"/>
+    <!-- Clean radial mechanical coil slits -->
+    <line x1="100" y1="68" x2="100" y2="54" stroke="#1A1E2E" stroke-width="3.5"/>
+    <line x1="56" y1="90" x2="40" y2="86" stroke="#1A1E2E" stroke-width="3.5"/>
+    <line x1="144" y1="90" x2="160" y2="86" stroke="#1A1E2E" stroke-width="3.5"/>
+
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#F43F5E" stroke-width="5.5"/>
+</svg>

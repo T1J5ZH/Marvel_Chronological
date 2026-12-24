@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c22"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#0B0C0F"/>
+  <g clip-path="url(#c22)">
+
+    <!-- Iconic sharp stylized skull silhouette -->
+    <path d="M100,24 C60,24 38,52 38,88 C38,108 46,122 58,132 L62,144 L68,144 L72,172 L82,172 L82,148 L88,148 L88,176 L97,176 L97,150 L103,150 L103,176 L112,176 L112,148 L118,148 L118,172 L128,172 L132,144 L138,144 L142,132 C154,122 162,108 162,88 C162,52 140,24 100,24 Z" fill="#F2F4F7"/>
+    <!-- Deep angular Punisher eye sockets -->
+    <path d="M52,82 L90,94 L82,114 C68,116 54,108 50,96 Z" fill="#0B0C0F"/>
+    <path d="M148,82 L110,94 L118,114 C132,116 146,108 150,96 Z" fill="#0B0C0F"/>
+    <!-- Sharp cheekbone shadow cuts -->
+    <polygon points="56,122 68,128 60,136" fill="#0B0C0F"/>
+    <polygon points="144,122 132,128 140,136" fill="#0B0C0F"/>
+    <!-- Inverted V fierce nasal cavity -->
+    <polygon points="100,104 90,128 100,124 110,128" fill="#0B0C0F"/>
+
+    <path d="M100,6 A94,94 0 0,1 100,194 Z" fill="#000000" fill-opacity="0.06"/>
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#475569" stroke-width="5.5"/>
+</svg>

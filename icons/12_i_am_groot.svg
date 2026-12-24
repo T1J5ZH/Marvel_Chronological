@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c12"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#1A3822"/>
+  <g clip-path="url(#c12)">
+
+    <!-- Subtle sunlit forest arch -->
+    <circle cx="100" cy="100" r="76" fill="#234C2E" fill-opacity="0.65"/>
+    <!-- Groot bark head silhouette with iconic crown jagged ridges -->
+    <path d="M56,144 C48,126 50,86 52,58 L66,68 L74,46 L88,62 L100,42 L114,62 L126,48 L136,68 L148,58 C152,86 152,126 144,144 C134,162 118,166 100,166 C82,166 66,162 56,144 Z" fill="#8C6239"/>
+    <!-- Subtle bark shading right half -->
+    <path d="M100,42 L114,62 L126,48 L136,68 L148,58 C152,86 152,126 144,144 C134,162 118,166 100,166 Z" fill="#704B28"/>
+    <!-- Bark groove lines -->
+    <path d="M74,72 L72,88 M126,74 L128,90 M100,68 L100,82" stroke="#54361A" stroke-width="3" stroke-linecap="round"/>
+    <!-- Expressive glossy Baby Groot eyes -->
+    <circle cx="77" cy="112" r="14" fill="#141414"/>
+    <circle cx="123" cy="112" r="14" fill="#141414"/>
+    <circle cx="72" cy="107" r="4.2" fill="#FFFFFF"/>
+    <circle cx="118" cy="107" r="4.2" fill="#FFFFFF"/>
+    <circle cx="81" cy="116" r="1.8" fill="#FFFFFF" fill-opacity="0.8"/>
+    <circle cx="127" cy="116" r="1.8" fill="#FFFFFF" fill-opacity="0.8"/>
+    <!-- Gentle cute smile -->
+    <path d="M88,136 C95,144 105,144 112,136" fill="none" stroke="#452A12" stroke-width="4" stroke-linecap="round"/>
+    <!-- Iconic fresh green sprouting leaves on crown -->
+    <path d="M124,60 C124,38 142,26 160,30 C156,50 140,62 124,60 Z" fill="#52C44B"/>
+    <path d="M124,60 C112,42 98,34 86,38 C94,54 110,64 124,60 Z" fill="#73DA66"/>
+    <path d="M124,60 L146,42" stroke="#2D7E2B" stroke-width="2" stroke-linecap="round"/>
+
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#52C44B" stroke-width="5.5"/>
+</svg>

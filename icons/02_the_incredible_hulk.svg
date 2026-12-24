@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c02"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#159E2F"/>
+  <g clip-path="url(#c02)">
+
+    <!-- Outer comic ink silhouette of clenched fist -->
+    <path d="M35,122 C28,100 32,68 48,54 C56,42 74,36 90,41 C106,33 128,36 141,50 C158,50 170,66 167,90 C169,115 157,145 134,157 C113,168 83,167 62,158 C46,151 39,138 35,122 Z" fill="#0B0F0C"/>
+    <!-- Left wrist/forearm shading wedge -->
+    <path d="M44,126 C52,146 76,158 106,156 C132,154 152,138 158,116 L146,118 C132,140 84,146 56,128 Z" fill="#0D7020"/>
+    <!-- 4 sculpted curled fingers / knuckles -->
+    <path d="M44,68 C44,58 55,53 64,57 L68,94 C66,102 52,102 47,94 Z" fill="#18AE34" stroke="#0B0F0C" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M68,52 C68,42 84,40 94,46 L94,92 C92,100 72,100 68,92 Z" fill="#1DC23B" stroke="#0B0F0C" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M97,49 C99,39 117,39 126,47 L123,93 C119,101 99,100 96,92 Z" fill="#18AE34" stroke="#0B0F0C" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M128,58 C132,49 149,52 154,63 L149,101 C144,108 128,105 125,97 Z" fill="#138E28" stroke="#0B0F0C" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Curled thumb across bottom of fingers -->
+    <path d="M42,104 C54,90 88,92 108,106 C115,112 110,127 98,131 C80,136 52,129 42,116 Z" fill="#1DC23B" stroke="#0B0F0C" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Thumb nail/knuckle crease -->
+    <path d="M88,105 C96,107 101,112 100,118" fill="none" stroke="#0B0F0C" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Palm lower fold -->
+    <path d="M56,133 C76,149 122,148 144,127 C150,121 153,110 153,104 L138,109 C125,128 84,135 60,124 Z" fill="#159E2F"/>
+    <!-- Dynamic knuckle highlights -->
+    <path d="M75,55 L87,54" stroke="#62E875" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M105,53 L117,54" stroke="#62E875" stroke-width="3.5" stroke-linecap="round"/>
+
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#0D6E1E" stroke-width="5.5"/>
+</svg>

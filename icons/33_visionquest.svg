@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c33"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#1B2A38"/>
+  <g clip-path="url(#c33)">
+
+    <!-- Sculpted crimson synthozoid head dome & cheeks -->
+    <path d="M46,84 C46,38 68,20 100,20 C132,20 154,38 154,84 L144,148 C132,172 116,180 100,180 C84,180 68,172 56,148 Z" fill="#9E1F32"/>
+    <!-- Geometric Vision teal-silver armor side panels -->
+    <path d="M44,82 L72,62 L76,132 L54,152 Z" fill="#5D8A8E"/>
+    <path d="M156,82 L128,62 L124,132 L146,152 Z" fill="#5D8A8E"/>
+    <path d="M74,156 L100,148 L126,156 L116,178 L84,178 Z" fill="#7CA3A8"/>
+    <!-- Subtle tech cheek circuit seams -->
+    <line x1="60" y1="118" x2="88" y2="128" stroke="#F1F5F9" stroke-width="2.5" stroke-opacity="0.5"/>
+    <line x1="140" y1="118" x2="112" y2="128" stroke="#F1F5F9" stroke-width="2.5" stroke-opacity="0.5"/>
+    <!-- Calm crisp narrow synthozoid eyes -->
+    <polygon points="62,102 90,106 86,113 64,110" fill="#E0F2FE"/>
+    <polygon points="138,102 110,106 114,113 136,110" fill="#E0F2FE"/>
+    <!-- Radiant golden Mind Stone diamond on forehead -->
+    <polygon points="100,32 119,60 100,88 81,60" fill="#FFD43B" stroke="#FFF9DB" stroke-width="3"/>
+    <polygon points="100,44 111,60 100,76 89,60" fill="#FFF3B0"/>
+
+    <path d="M100,6 A94,94 0 0,1 100,194 Z" fill="#000000" fill-opacity="0.07"/>
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#FACC15" stroke-width="5.5"/>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c41"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#121214"/>
+  <g clip-path="url(#c41)">
+
+    <!-- Giant stark noir pale full moon -->
+    <circle cx="100" cy="96" r="76" fill="#E5E4DE"/>
+    <!-- Subtle crater shadow marks -->
+    <circle cx="68" cy="64" r="14" fill="#CFCDC4"/>
+    <circle cx="138" cy="76" r="10" fill="#CFCDC4"/>
+    <circle cx="122" cy="54" r="6" fill="#CFCDC4"/>
+    <!-- Fierce howling wolf head profile silhouette emerging from base -->
+    <path d="M24,180 C34,152 50,124 68,108 L64,74 L84,96 L94,64 L106,94 L144,68 C150,64 156,70 154,78 L128,104 L144,104 C146,112 138,118 128,120 L118,122 C132,140 144,160 150,180 Z" fill="#0B0B0D"/>
+    <!-- Subtle crimson Bloodstone jewel accent -->
+    <polygon points="154,132 162,144 154,156 146,144" fill="#DC2626" stroke="#0B0B0D" stroke-width="2.5"/>
+
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#D4D4D8" stroke-width="5.5"/>
+</svg>

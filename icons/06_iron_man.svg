@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c06"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#C81826"/>
+  <g clip-path="url(#c06)">
+
+    <!-- Outer helmet contour & darker side panels -->
+    <path d="M54,24 L146,24 L164,92 L148,164 L120,180 L80,180 L52,164 L36,92 Z" fill="#9E101B"/>
+    <!-- Ear pods -->
+    <rect x="28" y="84" width="14" height="44" rx="5" fill="#7D0B14"/>
+    <rect x="158" y="84" width="14" height="44" rx="5" fill="#7D0B14"/>
+    <!-- Forehead crimson dome center tab -->
+    <path d="M58,28 L142,28 L150,76 L138,154 L118,170 L82,170 L62,154 L50,76 Z" fill="#F5CB54"/>
+    <!-- Central forehead red notch -->
+    <path d="M80,22 L120,22 L114,50 L86,50 Z" fill="#B81320"/>
+    <!-- Brow seam line -->
+    <path d="M52,82 L82,92 L100,88 L118,92 L148,82" fill="none" stroke="#9E101B" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Sculpted cheek shading planes -->
+    <path d="M52,108 L76,122 L76,158 L60,146 Z" fill="#CFA12B"/>
+    <path d="M148,108 L124,122 L124,158 L140,146 Z" fill="#CFA12B"/>
+    <!-- Jaw/chin sculpted dark gold crease -->
+    <path d="M76,144 L124,144 L116,156 L84,156 Z" fill="#B58A1E"/>
+    <line x1="78" y1="146" x2="122" y2="146" stroke="#7D0B14" stroke-width="4" stroke-linecap="round"/>
+    <!-- Vertical chin center notch -->
+    <line x1="100" y1="156" x2="100" y2="170" stroke="#9E101B" stroke-width="3"/>
+    <!-- Glowing narrow angled eyes -->
+    <polygon points="58,93 93,101 89,112 61,107" fill="#E8FAFF" stroke="#7D0B14" stroke-width="3.5" stroke-linejoin="round"/>
+    <polygon points="142,93 107,101 111,112 139,107" fill="#E8FAFF" stroke="#7D0B14" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Subtle inner eye cyan glow -->
+    <polygon points="62,96 89,102 86,109 64,105" fill="#FFFFFF"/>
+    <polygon points="138,96 111,102 114,109 136,105" fill="#FFFFFF"/>
+    <!-- Vertical cheek edge bevels -->
+    <path d="M52,82 L58,108 L60,146" fill="none" stroke="#B81320" stroke-width="3"/>
+    <path d="M148,82 L142,108 L140,146" fill="none" stroke="#B81320" stroke-width="3"/>
+
+    <path d="M100,6 A94,94 0 0,1 100,194 Z" fill="#000000" fill-opacity="0.08"/>
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#820C16" stroke-width="5.5"/>
+</svg>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c51"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#3B0A14"/>
+  <g clip-path="url(#c51)">
+
+    <!-- Subtle velvet royal halo -->
+    <circle cx="100" cy="100" r="76" fill="#520F1D" fill-opacity="0.7"/>
+    <!-- Sculpted 3-point flared golden crown -->
+    <path d="M36,138 L28,68 L74,104 L100,44 L126,104 L172,68 L164,138 Z" fill="#F2C641" stroke="#7A520B" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Flat 2-tone right-side crown shading -->
+    <path d="M100,44 L126,104 L172,68 L164,138 L100,138 Z" fill="#D9A722"/>
+    <!-- Polished gold spheres tipping crown points -->
+    <circle cx="28" cy="64" r="8" fill="#FFE68C" stroke="#7A520B" stroke-width="2.5"/>
+    <circle cx="100" cy="40" r="9.5" fill="#FFE68C" stroke="#7A520B" stroke-width="2.5"/>
+    <circle cx="172" cy="64" r="8" fill="#FFE68C" stroke="#7A520B" stroke-width="2.5"/>
+    <!-- Arched royal lower band -->
+    <rect x="34" y="132" width="132" height="22" rx="6" fill="#E6B32E" stroke="#7A520B" stroke-width="3.5"/>
+    <!-- 3 crisp inlaid jewel facets (sapphire, ruby, emerald) -->
+    <polygon points="62,137 68,143 62,149 56,143" fill="#2563EB"/>
+    <polygon points="100,135 107,143 100,151 93,143" fill="#DC2626" stroke="#FFF2B0" stroke-width="1.5"/>
+    <polygon points="138,137 144,143 138,149 132,143" fill="#16A34A"/>
+
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#F2C641" stroke-width="5.5"/>
+</svg>

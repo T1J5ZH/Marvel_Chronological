@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c47"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#0E1C33"/>
+  <g clip-path="url(#c47)">
+
+    <!-- Curved cyan broadcast radio signal waves -->
+    <g fill="none" stroke="#38BDF8" stroke-linecap="round">
+      <path d="M56,52 A48,48 0 0,0 44,96" stroke-width="4.5" stroke-opacity="0.8"/>
+      <path d="M144,52 A48,48 0 0,1 156,96" stroke-width="4.5" stroke-opacity="0.8"/>
+    </g>
+    <!-- Microphone rounded silver capsule head -->
+    <rect x="78" y="38" width="44" height="68" rx="22" fill="#E2E8F0"/>
+    <rect x="100" y="38" width="22" height="68" rx="11" fill="#CBD5E1"/>
+    <!-- Horizontal grille slits -->
+    <line x1="84" y1="56" x2="116" y2="56" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+    <line x1="82" y1="68" x2="118" y2="68" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+    <line x1="84" y1="80" x2="116" y2="80" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+    <!-- Curved cyan U-yoke mount & stand -->
+    <path d="M62,88 A38,38 0 0,0 138,88" fill="none" stroke="#38BDF8" stroke-width="8" stroke-linecap="round"/>
+    <line x1="100" y1="126" x2="100" y2="156" stroke="#E2E8F0" stroke-width="8"/>
+    <rect x="70" y="152" width="60" height="10" rx="5" fill="#E2E8F0"/>
+
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#38BDF8" stroke-width="5.5"/>
+</svg>

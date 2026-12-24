@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c09"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#0A173B"/>
+  <g clip-path="url(#c09)">
+
+    <!-- Bold crimson chest sash chevron bands -->
+    <polygon points="0,58 76,78 124,78 200,58 200,126 124,142 76,142 0,126" fill="#C41625"/>
+    <!-- Bottom deep red contour shadow -->
+    <polygon points="0,126 76,142 124,142 200,126 200,140 124,156 76,156 0,140" fill="#8C0D18"/>
+    <!-- Twin gold trim bars sweeping horizontally into V -->
+    <polygon points="0,68 72,88 128,88 200,68 200,79 128,99 72,99 0,79" fill="#F2C94C"/>
+    <polygon points="0,114 72,130 128,130 200,114 200,125 128,141 72,141 0,125" fill="#F2C94C"/>
+    <!-- Center dark navy backing behind star -->
+    <polygon points="100,48 124,100 100,152 76,100" fill="#0A173B" fill-opacity="0.45"/>
+    <!-- Razor-sharp 8-point Hala star -->
+    <polygon points="100.00,48.00 106.12,85.22 136.77,63.23 114.78,93.88 152.00,100.00 114.78,106.12 136.77,136.77 106.12,114.78 100.00,152.00 93.88,114.78 63.23,136.77 85.22,106.12 48.00,100.00 85.22,93.88 63.23,63.23 93.88,85.22" fill="#F6D155"/>
+    <!-- Alternating faceted gold bevel on 4 main rays -->
+    <polygon points="100,100 100,48 112,88" fill="#FFF0A8"/>
+    <polygon points="100,100 152,100 112,112" fill="#CFA128"/>
+    <polygon points="100,100 100,152 88,112" fill="#CFA128"/>
+    <polygon points="100,100 48,100 88,88" fill="#FFF0A8"/>
+
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#F2C94C" stroke-width="5.5"/>
+</svg>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c13"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#242830"/>
+  <g clip-path="url(#c13)">
+
+    <!-- Sculpted silver helmet dome outer shell -->
+    <path d="M40,104 C38,44 64,20 100,20 C136,20 162,44 160,104 L152,162 C136,180 64,180 48,162 Z" fill="#9AA5B1"/>
+    <!-- Metallic crown crimson armor plating -->
+    <path d="M52,72 C56,36 78,24 100,24 C122,24 144,36 148,72 L134,104 L100,96 L66,104 Z" fill="#CE2029"/>
+    <path d="M88,22 L112,22 L108,82 L92,82 Z" fill="#E6EBF0"/>
+    <!-- Classic twin crimson angled visor eyes -->
+    <path d="M48,86 L92,98 L86,124 L50,114 Z" fill="#181A1F"/>
+    <path d="M152,86 L108,98 L114,124 L150,114 Z" fill="#181A1F"/>
+    <path d="M54,91 L87,100 L82,118 L55,110 Z" fill="#E02430"/>
+    <path d="M146,91 L113,100 L118,118 L145,110 Z" fill="#E02430"/>
+    <!-- Gloss sheen on lenses -->
+    <path d="M58,95 L81,101" stroke="#FF9EA5" stroke-width="3" stroke-linecap="round"/>
+    <path d="M119,101 L142,95" stroke="#FF9EA5" stroke-width="3" stroke-linecap="round"/>
+    <!-- Sculpted silver respirator cheek tubes -->
+    <path d="M36,118 L76,136 L72,154 L32,136 Z" fill="#DCE4EC"/>
+    <path d="M164,118 L124,136 L128,154 L168,136 Z" fill="#DCE4EC"/>
+    <!-- Chin grill module -->
+    <path d="M74,128 L126,128 L122,168 L78,168 Z" fill="#CFD8E3"/>
+    <rect x="86" y="138" width="28" height="22" rx="4" fill="#2A2F3A"/>
+    <line x1="86" y1="146" x2="114" y2="146" stroke="#9AA5B1" stroke-width="2.5"/>
+    <line x1="86" y1="153" x2="114" y2="153" stroke="#9AA5B1" stroke-width="2.5"/>
+    <!-- Subtle side crimson jaw accents -->
+    <path d="M40,140 L74,154 L76,166 L48,160 Z" fill="#9E141C"/>
+    <path d="M160,140 L126,154 L124,166 L152,160 Z" fill="#9E141C"/>
+
+    <path d="M100,6 A94,94 0 0,1 100,194 Z" fill="#000000" fill-opacity="0.08"/>
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#CE2029" stroke-width="5.5"/>
+</svg>

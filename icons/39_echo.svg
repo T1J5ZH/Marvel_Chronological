@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c39"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#360E0D"/>
+  <g clip-path="url(#c39)">
+
+    <!-- Concentric acoustic soundwave arcs radiating left & right -->
+    <g fill="none" stroke="#F4ECE4" stroke-linecap="round">
+      <path d="M46,66 A64,64 0 0,0 46,134" stroke-width="5.5" stroke-opacity="0.85"/>
+      <path d="M30,52 A84,84 0 0,0 30,148" stroke-width="4" stroke-opacity="0.45"/>
+      <path d="M154,66 A64,64 0 0,1 154,134" stroke-width="5.5" stroke-opacity="0.85"/>
+      <path d="M170,52 A84,84 0 0,1 170,148" stroke-width="4" stroke-opacity="0.45"/>
+    </g>
+    <!-- Sculpted Maya Lopez crimson handprint -->
+    <g fill="#E0432D" stroke="#F4ECE4" stroke-width="2" stroke-linejoin="round">
+      <!-- Palm -->
+      <path d="M76,144 C70,130 70,104 76,94 C86,88 114,88 124,94 C130,104 128,132 120,146 C110,156 86,156 76,144 Z"/>
+      <!-- Thumb -->
+      <path d="M74,126 L56,108 C52,102 58,94 65,98 L80,114 Z"/>
+      <!-- 4 tapered fingers -->
+      <rect x="74" y="56" width="11" height="44" rx="5.5" transform="rotate(-10 79 78)"/>
+      <rect x="89" y="42" width="11" height="54" rx="5.5" transform="rotate(-2 94 69)"/>
+      <rect x="105" y="45" width="11" height="52" rx="5.5" transform="rotate(6 110 71)"/>
+      <rect x="119" y="60" width="10" height="42" rx="5" transform="rotate(14 124 81)"/>
+    </g>
+
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#E0432D" stroke-width="5.5"/>
+</svg>

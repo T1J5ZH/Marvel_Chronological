@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c08"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#0E172A"/>
+  <g clip-path="url(#c08)">
+
+    <!-- Inner subtle radial accent -->
+    <circle cx="100" cy="100" r="76" fill="#13213B"/>
+    <!-- Incomplete precision outer metallic ring -->
+    <path d="M138,44 A66,66 0 1,1 58,150" fill="none" stroke="#E2E8F0" stroke-width="11" stroke-linecap="butt"/>
+    <path d="M58,150 A66,66 0 0,1 124,38" fill="none" stroke="#60A5FA" stroke-width="5" stroke-opacity="0.45"/>
+    <!-- Sculpted Avengers "A" polygon (zero system text) -->
+    <polygon points="108,24 134,24 134,154 110,154 110,104 110,64 62,162 36,162" fill="#F8FAFC"/>
+    <!-- Subtle shadow bevel on right pillar -->
+    <polygon points="122,24 134,24 134,154 122,154" fill="#94A3B8"/>
+    <!-- Iconic arrow crossbar piercing left-to-right -->
+    <polygon points="74,104 114,104 114,91 142,113 114,135 114,122 65,122" fill="#E2E8F0" stroke="#0E172A" stroke-width="4" stroke-linejoin="round"/>
+    <polygon points="114,104 114,91 142,113 114,113" fill="#FFFFFF"/>
+
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#60A5FA" stroke-width="5.5"/>
+</svg>

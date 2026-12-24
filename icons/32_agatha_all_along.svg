@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c32"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#1E0B38"/>
+  <g clip-path="url(#c32)">
+
+    <!-- Delicate silver crescent moon behind broom -->
+    <path d="M114,34 A62,62 0 1,0 162,128 A48,48 0 1,1 114,34 Z" fill="#E9D5FF" fill-opacity="0.28"/>
+    <!-- 4-point violet/silver witch sparkles -->
+    <polygon points="146,52 150,62 160,66 150,70 146,80 142,70 132,66 142,62" fill="#E9D5FF"/>
+    <polygon points="50,126 53,133 60,136 53,139 50,146 47,139 40,136 47,133" fill="#C084FC"/>
+    <!-- Angled sculpted witch's broomstick -->
+    <g transform="rotate(38 100 100)">
+      <path d="M94,28 C94,23 106,23 106,28 L104,116 L96,116 Z" fill="#7D4C29"/>
+      <!-- Flared curved violet-magic bristle tail -->
+      <path d="M84,114 L116,114 L134,166 C116,174 84,174 66,166 Z" fill="#9333EA"/>
+      <path d="M100,114 L116,114 L134,166 L100,172 Z" fill="#7E22CE"/>
+      <!-- Bristle texture grooves -->
+      <line x1="90" y1="124" x2="80" y2="164" stroke="#E9D5FF" stroke-width="2.2" stroke-opacity="0.6" stroke-linecap="round"/>
+      <line x1="100" y1="124" x2="100" y2="168" stroke="#E9D5FF" stroke-width="2.2" stroke-opacity="0.6" stroke-linecap="round"/>
+      <line x1="110" y1="124" x2="120" y2="164" stroke="#E9D5FF" stroke-width="2.2" stroke-opacity="0.6" stroke-linecap="round"/>
+      <!-- Golden-lavender binding collar band -->
+      <rect x="82" y="109" width="36" height="10" rx="4" fill="#E9D5FF"/>
+    </g>
+
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#A855F7" stroke-width="5.5"/>
+</svg>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c20"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#0E3B25"/>
+  <g clip-path="url(#c20)">
+
+    <!-- Inner golden chi aura ring -->
+    <circle cx="100" cy="100" r="74" fill="none" stroke="#F2BF35" stroke-width="2.5" stroke-opacity="0.35"/>
+    <!-- Sculpted coiled Shou-Lao dragon silhouette -->
+    <path d="M56,148 C42,126 42,88 64,62 C82,42 114,38 138,54 L158,48 L142,68 C148,74 152,82 146,88 L124,84 C120,94 108,96 102,88 C98,82 96,72 104,68 C90,64 78,74 74,90 C70,108 82,124 102,126 C122,128 138,118 144,104 L158,114 C148,144 118,162 88,160 C72,159 62,155 56,148 Z" fill="#F2BF35"/>
+    <!-- Fierce horned dragon head & whiskers -->
+    <path d="M118,46 L112,26 L128,44 Z" fill="#FFE68C"/>
+    <path d="M134,50 L144,30 L142,54 Z" fill="#FFE68C"/>
+    <circle cx="128" cy="64" r="3.8" fill="#0E3B25"/>
+    <!-- Crisp inner glowing tail spike & flame dorsal fins -->
+    <polygon points="48,108 32,102 46,94" fill="#FFE68C"/>
+    <polygon points="56,78 44,64 62,64" fill="#FFE68C"/>
+    <polygon points="82,50 82,34 96,44" fill="#FFE68C"/>
+    <!-- Tail flame tip -->
+    <path d="M148,106 L166,102 L156,120 Z" fill="#FFF2B0"/>
+
+    <path d="M100,6 A94,94 0 0,1 100,194 Z" fill="#000000" fill-opacity="0.07"/>
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#F2BF35" stroke-width="5.5"/>
+</svg>

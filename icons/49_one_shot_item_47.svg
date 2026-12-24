@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c49"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#141D2B"/>
+  <g clip-path="url(#c49)">
+
+    <!-- Angular titanium containment crate -->
+    <polygon points="48,54 152,54 164,66 164,134 152,146 48,146 36,134 36,66" fill="#334155" stroke="#CBD5E1" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Corner amber hazard brackets -->
+    <polygon points="36,66 56,54 68,54 36,80" fill="#EAB308"/>
+    <polygon points="164,134 144,146 132,146 164,120" fill="#EAB308"/>
+    <!-- Horizontal reinforced lock bar -->
+    <line x1="36" y1="100" x2="164" y2="100" stroke="#0F172A" stroke-width="6"/>
+    <!-- Bolted corner latches -->
+    <circle cx="52" cy="130" r="4" fill="#94A3B8"/>
+    <circle cx="148" cy="70" r="4" fill="#94A3B8"/>
+    <!-- Glowing alien Chitauri cyan core chevron at center -->
+    <polygon points="100,70 128,100 100,130 72,100" fill="#0F172A" stroke="#38BDF8" stroke-width="4" stroke-linejoin="round"/>
+    <polygon points="100,82 116,100 100,118 84,100" fill="#38E0FF"/>
+    <polygon points="100,90 108,100 100,110 92,100" fill="#FFFFFF"/>
+
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#38E0FF" stroke-width="5.5"/>
+</svg>

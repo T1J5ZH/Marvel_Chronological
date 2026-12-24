@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c14"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#111216"/>
+  <g clip-path="url(#c14)">
+
+    <!-- Subtle tactical segmented matte ring -->
+    <circle cx="100" cy="100" r="76" fill="none" stroke="#2D313B" stroke-width="4" stroke-dasharray="90 22"/>
+    <!-- Outer shadow rim of hourglass -->
+    <path d="M52,32 L148,32 C152,32 154,37 151,42 L116,100 L151,158 C154,163 152,168 148,168 L52,168 C48,168 46,163 49,158 L84,100 L49,42 C46,37 48,32 52,32 Z" fill="#8C0F18"/>
+    <!-- Crisp bold crimson hourglass -->
+    <path d="M58,38 L142,38 L109,100 L142,162 L58,162 L91,100 Z" fill="#DC1E2C"/>
+    <!-- Subtle 2-tone facet split -->
+    <path d="M100,38 L142,38 L109,100 L142,162 L100,162 Z" fill="#B51420"/>
+    <!-- Fine Widow's Bite side accent notches -->
+    <circle cx="40" cy="100" r="4" fill="#DC1E2C"/>
+    <circle cx="160" cy="100" r="4" fill="#DC1E2C"/>
+
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#DC1E2C" stroke-width="5.5"/>
+</svg>

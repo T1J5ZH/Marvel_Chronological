@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c24"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#0A0E1C"/>
+  <g clip-path="url(#c24)">
+
+    <!-- Vertical yin-yang split: obsidian Cloak left, luminous light right -->
+    <path d="M100,0 L200,0 L200,200 L100,200 Z" fill="#F1F5F9"/>
+    <!-- Subtle diagonal shadow hood curve on dark side -->
+    <path d="M40,180 C52,116 74,78 100,66 L100,194 Z" fill="#18223A"/>
+    <!-- Glowing radiant halo behind dagger -->
+    <circle cx="100" cy="96" r="32" fill="#7DD3FC" fill-opacity="0.28"/>
+    <!-- Iconic glowing light dagger bisecting center -->
+    <polygon points="100,24 114,106 100,116 86,106" fill="#FFFFFF" stroke="#38BDF8" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="100,24 114,106 100,116" fill="#BAE6FD"/>
+    <!-- Crossguard & hilt -->
+    <polygon points="62,112 100,106 138,112 100,122" fill="#38BDF8" stroke="#0A0E1C" stroke-width="2.5"/>
+    <rect x="93" y="120" width="14" height="36" rx="3" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5"/>
+    <circle cx="100" cy="162" r="7" fill="#38BDF8"/>
+
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#7DD3FC" stroke-width="5.5"/>
+</svg>

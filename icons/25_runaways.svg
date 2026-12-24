@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c25"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#1E1236"/>
+  <g clip-path="url(#c25)">
+
+    <!-- Vibrant Pride magenta-violet accent ring -->
+    <path d="M36,136 A74,74 0 1,1 164,64" fill="none" stroke="#EC4899" stroke-width="4" stroke-opacity="0.7"/>
+    <!-- Sleek sculpted Old Lace deinonychus raptor silhouette -->
+    <path d="M48,162 C44,126 52,86 78,62 C92,50 112,48 134,54 L162,64 C166,68 164,78 156,82 L124,86 L150,96 C150,104 142,108 132,108 L108,108 C102,124 106,144 112,166 Z" fill="#C084FC"/>
+    <!-- Crest spines along back of head/neck -->
+    <polygon points="64,76 50,58 72,62" fill="#EC4899"/>
+    <polygon points="78,62 68,42 90,52" fill="#EC4899"/>
+    <polygon points="96,52 94,34 110,48" fill="#EC4899"/>
+    <!-- Subtle shadow plane lower neck -->
+    <path d="M108,108 L124,86 L156,82 C158,82 146,104 132,108 Z" fill="#9333EA"/>
+    <!-- Fierce eye & nostril dot -->
+    <polygon points="112,68 128,70 120,78" fill="#FFFFFF"/>
+    <circle cx="152" cy="70" r="2.2" fill="#1E1236"/>
+    <!-- Tiny sharp tooth hint -->
+    <polygon points="132,85 135,91 139,84" fill="#FFFFFF"/>
+
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#EC4899" stroke-width="5.5"/>
+</svg>

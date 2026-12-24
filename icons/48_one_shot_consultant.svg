@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c48"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#111827"/>
+  <g clip-path="url(#c48)">
+
+    <!-- Subtle dark steel shield-badge backing -->
+    <circle cx="100" cy="100" r="76" fill="#1C2638"/>
+    <!-- Briefcase top handle -->
+    <path d="M78,68 L78,52 C78,48 82,45 86,45 L114,45 C118,45 122,48 122,52 L122,68" fill="none" stroke="#CBD5E1" stroke-width="8.5" stroke-linejoin="round"/>
+    <!-- Main dark slate briefcase body -->
+    <rect x="34" y="68" width="132" height="86" rx="10" fill="#3B475C" stroke="#E2E8F0" stroke-width="3"/>
+    <!-- Top overlapping lid flap -->
+    <path d="M34,78 C34,72 38,68 44,68 L156,68 C162,68 166,72 166,78 L166,104 C132,114 68,114 34,104 Z" fill="#4D5C75"/>
+    <!-- Reinforced brushed steel bottom corners -->
+    <path d="M34,136 L34,144 C34,150 38,154 44,154 L54,154 Z" fill="#94A3B8"/>
+    <path d="M166,136 L166,144 C166,150 162,154 156,154 L146,154 Z" fill="#94A3B8"/>
+    <!-- Twin brass executive clasps -->
+    <rect x="64" y="99" width="16" height="16" rx="3" fill="#EBBF4E" stroke="#1E293B" stroke-width="2"/>
+    <rect x="120" y="99" width="16" height="16" rx="3" fill="#EBBF4E" stroke="#1E293B" stroke-width="2"/>
+
+    <path d="M100,6 A94,94 0 0,1 100,194 Z" fill="#000000" fill-opacity="0.07"/>
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#94A3B8" stroke-width="5.5"/>
+</svg>

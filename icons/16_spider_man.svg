@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c16"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#CC121E"/>
+  <g clip-path="url(#c16)">
+
+    <!-- Subtle radial mask depth ring -->
+    <circle cx="100" cy="100" r="94" fill="#CC121E"/>
+    <circle cx="100" cy="102" r="76" fill="#D81622"/>
+    <!-- Authentic curved radial spider-web lines radiating from nose (100,104) -->
+    <g stroke="#111113" stroke-width="2.6" fill="none">
+      <line x1="100" y1="104" x2="100" y2="0"/>
+      <line x1="100" y1="104" x2="100" y2="200"/>
+      <line x1="100" y1="104" x2="0" y2="104"/>
+      <line x1="100" y1="104" x2="200" y2="104"/>
+      <line x1="100" y1="104" x2="20" y2="24"/>
+      <line x1="100" y1="104" x2="180" y2="24"/>
+      <line x1="100" y1="104" x2="20" y2="184"/>
+      <line x1="100" y1="104" x2="180" y2="184"/>
+      <line x1="100" y1="104" x2="58" y2="0"/>
+      <line x1="100" y1="104" x2="142" y2="0"/>
+      <line x1="100" y1="104" x2="58" y2="200"/>
+      <line x1="100" y1="104" x2="142" y2="200"/>
+      <!-- Concentric scalloped web arcs -->
+      <circle cx="100" cy="104" r="24"/>
+      <circle cx="100" cy="104" r="48"/>
+      <circle cx="100" cy="104" r="72"/>
+      <circle cx="100" cy="104" r="95"/>
+    </g>
+    <!-- Expressive sculpted Spider-Man white lenses with thick ink rims -->
+    <path d="M90,114 C82,66 44,44 26,56 C20,96 46,136 86,128 C91,126 91,119 90,114 Z" fill="#FFFFFF" stroke="#0B0C0E" stroke-width="10.5" stroke-linejoin="round"/>
+    <path d="M110,114 C118,66 156,44 174,56 C180,96 154,136 114,128 C109,126 109,119 110,114 Z" fill="#FFFFFF" stroke="#0B0C0E" stroke-width="10.5" stroke-linejoin="round"/>
+    <!-- Subtle inner lens shadow curve -->
+    <path d="M36,68 C34,94 52,118 78,118" fill="none" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+    <path d="M164,68 C166,94 148,118 122,118" fill="none" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+
+    <path d="M100,6 A94,94 0 0,1 100,194 Z" fill="#000000" fill-opacity="0.07"/>
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#0B0C0E" stroke-width="6.5"/>
+</svg>

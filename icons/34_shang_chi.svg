@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c34"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#680E14"/>
+  <g clip-path="url(#c34)">
+
+    <circle cx="100" cy="100" r="76" fill="#4D080D"/>
+    <circle cx="100" cy="100" r="32" fill="#F4C442" fill-opacity="0.20"/>
+    <!-- Ten precision orbiting golden rings -->
+    <ellipse cx="100.0" cy="48.0" rx="17" ry="10.5" transform="rotate(0 100.0 48.0)" fill="none" stroke="#F4C442" stroke-width="6.5"/><ellipse cx="100.0" cy="48.0" rx="17" ry="10.5" transform="rotate(0 100.0 48.0)" fill="none" stroke="#FFF2B0" stroke-width="2"/><ellipse cx="130.6" cy="57.9" rx="17" ry="10.5" transform="rotate(36 130.6 57.9)" fill="none" stroke="#F4C442" stroke-width="6.5"/><ellipse cx="130.6" cy="57.9" rx="17" ry="10.5" transform="rotate(36 130.6 57.9)" fill="none" stroke="#FFF2B0" stroke-width="2"/><ellipse cx="149.5" cy="83.9" rx="17" ry="10.5" transform="rotate(72 149.5 83.9)" fill="none" stroke="#F4C442" stroke-width="6.5"/><ellipse cx="149.5" cy="83.9" rx="17" ry="10.5" transform="rotate(72 149.5 83.9)" fill="none" stroke="#FFF2B0" stroke-width="2"/><ellipse cx="149.5" cy="116.1" rx="17" ry="10.5" transform="rotate(108 149.5 116.1)" fill="none" stroke="#F4C442" stroke-width="6.5"/><ellipse cx="149.5" cy="116.1" rx="17" ry="10.5" transform="rotate(108 149.5 116.1)" fill="none" stroke="#FFF2B0" stroke-width="2"/><ellipse cx="130.6" cy="142.1" rx="17" ry="10.5" transform="rotate(144 130.6 142.1)" fill="none" stroke="#F4C442" stroke-width="6.5"/><ellipse cx="130.6" cy="142.1" rx="17" ry="10.5" transform="rotate(144 130.6 142.1)" fill="none" stroke="#FFF2B0" stroke-width="2"/><ellipse cx="100.0" cy="152.0" rx="17" ry="10.5" transform="rotate(180 100.0 152.0)" fill="none" stroke="#F4C442" stroke-width="6.5"/><ellipse cx="100.0" cy="152.0" rx="17" ry="10.5" transform="rotate(180 100.0 152.0)" fill="none" stroke="#FFF2B0" stroke-width="2"/><ellipse cx="69.4" cy="142.1" rx="17" ry="10.5" transform="rotate(216 69.4 142.1)" fill="none" stroke="#F4C442" stroke-width="6.5"/><ellipse cx="69.4" cy="142.1" rx="17" ry="10.5" transform="rotate(216 69.4 142.1)" fill="none" stroke="#FFF2B0" stroke-width="2"/><ellipse cx="50.5" cy="116.1" rx="17" ry="10.5" transform="rotate(252 50.5 116.1)" fill="none" stroke="#F4C442" stroke-width="6.5"/><ellipse cx="50.5" cy="116.1" rx="17" ry="10.5" transform="rotate(252 50.5 116.1)" fill="none" stroke="#FFF2B0" stroke-width="2"/><ellipse cx="50.5" cy="83.9" rx="17" ry="10.5" transform="rotate(288 50.5 83.9)" fill="none" stroke="#F4C442" stroke-width="6.5"/><ellipse cx="50.5" cy="83.9" rx="17" ry="10.5" transform="rotate(288 50.5 83.9)" fill="none" stroke="#FFF2B0" stroke-width="2"/><ellipse cx="69.4" cy="57.9" rx="17" ry="10.5" transform="rotate(324 69.4 57.9)" fill="none" stroke="#F4C442" stroke-width="6.5"/><ellipse cx="69.4" cy="57.9" rx="17" ry="10.5" transform="rotate(324 69.4 57.9)" fill="none" stroke="#FFF2B0" stroke-width="2"/>
+    <!-- Center glowing ring vortex seal -->
+    <circle cx="100" cy="100" r="18" fill="#680E14" stroke="#F4C442" stroke-width="5"/>
+    <circle cx="100" cy="100" r="7" fill="#FFF2B0"/>
+
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#F4C442" stroke-width="5.5"/>
+</svg>

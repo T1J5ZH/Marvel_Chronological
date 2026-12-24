@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c04"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#CE1B28"/>
+  <g clip-path="url(#c04)">
+
+    <circle cx="100" cy="100" r="94" fill="#CE1B28"/>
+    <circle cx="100" cy="100" r="73" fill="#F8FAFC"/>
+    <circle cx="100" cy="100" r="53" fill="#CE1B28"/>
+    <circle cx="100" cy="100" r="33" fill="#164285"/>
+    <polygon points="100.00,68.50 107.17,90.13 129.96,90.27 111.60,103.77 118.52,125.48 100.00,112.20 81.48,125.48 88.40,103.77 70.04,90.27 92.83,90.13" fill="#FFFFFF"/>
+    <!-- Subtle brushed metallic diagonal sheen -->
+    <path d="M22,42 L158,178 A94,94 0 0,0 178,158 L42,22 A94,94 0 0,0 22,42 Z" fill="#FFFFFF" fill-opacity="0.09"/>
+
+    <path d="M100,6 A94,94 0 0,1 100,194 Z" fill="#000000" fill-opacity="0.07"/>
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#96111B" stroke-width="5"/>
+</svg>

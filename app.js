@@ -4,6 +4,61 @@ const KEY="idovonal-v1",$=s=>document.querySelector(s);
 const key=i=>L[i][3]||(L[i][0]+"-"+L[i][1]).toLowerCase().replace(/[^a-z0-9]+/g,"-");
 const full=i=>L[i][0]+(L[i][4]?" ("+L[i][4]+")":"");
 const type=i=>L[i][5]?L[i][5]:L[i][2]?"series":/One-Shot|Werewolf by Night|Holiday Special|One Last Kill/.test(L[i][0])?"special":"film";
+// cím -> ikon (icons/ mappa); a sorrend számít
+const ICONS=[
+ [/Thor's Hammer/,"50_one_shot_gas_station"],
+ [/The Consultant/,"48_one_shot_consultant"],
+ [/Item 47/,"49_one_shot_item_47"],
+ [/All Hail the King/,"51_one_shot_all_hail_the_king"],
+ [/Agent Carter/,"05_agent_carter"],
+ [/^Agents of S\.H\.I\.E\.L\.D/,"01_agents_of_shield"],
+ [/^She-Hulk/,"03_she_hulk"],
+ [/Hulk/,"02_the_incredible_hulk"],
+ [/^Captain America/,"04_captain_america"],
+ [/^Iron Man/,"06_iron_man"],
+ [/^Ironheart/,"40_ironheart"],
+ [/^Iron Fist/,"20_iron_fist"],
+ [/^Thor\b/,"07_thor"],
+ [/Avengers/,"08_avengers"],
+ [/^Ms\. Marvel/,"10_ms_marvel"],
+ [/^Captain Marvel|^The Marvels/,"09_captain_marvel"],
+ [/Guardians of the Galaxy/,"11_guardians"],
+ [/^I Am Groot/,"12_i_am_groot"],
+ [/^Ant-Man/,"13_ant_man"],
+ [/^Black Widow/,"14_black_widow"],
+ [/^Black Panther|Wakanda/,"15_black_panther"],
+ [/Spider-Man|Peter's To-Do/,"16_spider_man"],
+ [/^Daredevil/,"17_daredevil"],
+ [/^Jessica Jones/,"18_jessica_jones"],
+ [/^Luke Cage/,"19_luke_cage"],
+ [/^The Defenders/,"21_the_defenders"],
+ [/Punisher/,"22_the_punisher"],
+ [/^Inhumans/,"23_inhumans"],
+ [/^Cloak/,"24_cloak_and_dagger"],
+ [/^Runaways/,"25_runaways"],
+ [/^Helstrom/,"26_helstrom"],
+ [/Doctor Strange/,"27_doctor_strange"],
+ [/^Loki/,"28_loki"],
+ [/^What If/,"29_what_if"],
+ [/^Marvel Zombies/,"30_marvel_zombies"],
+ [/^WandaVision/,"31_wandavision"],
+ [/^Agatha/,"32_agatha_all_along"],
+ [/^VisionQuest/,"33_visionquest"],
+ [/^Shang-Chi/,"34_shang_chi"],
+ [/Falcon and the Winter/,"35_falcon_winter_soldier"],
+ [/^Eternals/,"36_eternals"],
+ [/^Hawkeye/,"37_hawkeye"],
+ [/^Moon Knight/,"38_moon_knight"],
+ [/^Echo\b/,"39_echo"],
+ [/^Werewolf by Night/,"41_werewolf_by_night"],
+ [/^Secret Invasion/,"42_secret_invasion"],
+ [/^Deadpool/,"43_deadpool_wolverine"],
+ [/^Wonder Man/,"44_wonder_man"],
+ [/^Thunderbolts/,"45_thunderbolts"],
+ [/Fantastic Four/,"46_fantastic_four"],
+ [/^WHIH/,"47_whih_news_front"]
+];
+const icon=t=>ICONS.find(([r])=>r.test(t))?.[1];
 const TYPE={film:"film",series:"sorozat",special:"speciális"};
 let kind="",state={},filter="",locked=false;
 try{state=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){locked=true}
@@ -32,7 +87,8 @@ function render(){
  $("#list").replaceChildren(...L.map(([t,y,n],i)=>{
   const d=all[i];if(filter&&d.s!==filter||kind&&type(i)!==kind||!t.toLowerCase().includes(q))return null;
   const row=el("div",null,"it "+d.s),dot=btn("",()=>cycle(i),"dot "+type(i));
-  dot.setAttribute("aria-label",t+": állapot váltása");
+  const ic=icon(t);if(ic){dot.classList.add("art");dot.style.backgroundImage=`url("icons/${ic}.svg")`}
+  dot.setAttribute("aria-label",t+": "+({none:"nem láttam",prog:"folyamatban",done:"láttam"})[d.s]+", állapot váltása");
   row.append(dot,el("h3",(i+1)+". "+t),el("small",(L[i][4]?L[i][4]+" · ":"")+y+(n?`, ${d.ep} / ${n} rész`:", "+TYPE[type(i)])+(d.s==="prog"?", folyamatban":"")));
   if(n){const box=el("div",null,"ep"),seg=el("div",null,"seg");for(let k=0;k<n;k++)seg.append(el("i",null,k<d.ep?"f":""));
    box.append(btn("−",()=>set(i,d.ep-1,"none")),seg,btn("+1",()=>set(i,d.ep+1,"prog")));row.append(box)}

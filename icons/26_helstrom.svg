@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c26"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#28080A"/>
+  <g clip-path="url(#c26)">
+
+    <!-- Outer sweeping ember flame -->
+    <path d="M100,20 C114,48 148,66 154,108 C158,144 134,172 100,172 C66,172 42,144 46,108 C50,82 64,66 72,58 C70,74 78,80 80,68 C82,48 92,34 100,20 Z" fill="#DC4414"/>
+    <!-- Mid amber flame tongue -->
+    <path d="M100,56 C116,80 136,96 134,126 C132,150 118,162 100,162 C82,162 68,150 66,126 C64,100 84,82 100,56 Z" fill="#F5A623"/>
+    <!-- Inner golden core -->
+    <path d="M100,96 C110,112 118,122 116,138 C114,150 108,156 100,156 C92,156 86,150 84,138 C82,122 90,112 100,96 Z" fill="#FFE082"/>
+    <!-- Subtle sharp dark occult diamond sigil inside flame -->
+    <polygon points="100,110 111,132 100,148 89,132" fill="#28080A"/>
+
+    <path d="M100,6 A94,94 0 0,1 100,194 Z" fill="#000000" fill-opacity="0.07"/>
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#EA580C" stroke-width="5.5"/>
+</svg>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c30"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#192612"/>
+  <g clip-path="url(#c30)">
+
+    <!-- Eerie pale full moon behind hand -->
+    <circle cx="100" cy="86" r="62" fill="#2A401E"/>
+    <!-- Torn sleeve cuff at wrist -->
+    <path d="M64,144 L136,144 L142,162 L120,158 L104,168 L84,158 L60,164 Z" fill="#475569"/>
+    <!-- Sculpted curved zombie palm & bony reaching fingers -->
+    <path d="M70,146 C66,126 62,108 58,92 C56,82 46,66 44,54 C43,46 52,44 56,52 L68,86 L74,40 C75,32 86,32 87,42 L86,84 L100,32 C102,24 113,26 113,36 L108,86 L124,42 C128,34 138,38 135,48 L124,94 L144,72 C150,66 158,74 152,82 L134,114 C132,126 130,136 128,146 Z" fill="#7FB03F" stroke="#101A0A" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- Bony knuckle crease lines -->
+    <path d="M84,108 C92,116 108,116 116,108" fill="none" stroke="#365314" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="76" cy="96" r="2.8" fill="#D9F99D" fill-opacity="0.7"/>
+    <circle cx="98" cy="92" r="2.8" fill="#D9F99D" fill-opacity="0.7"/>
+    <circle cx="118" cy="96" r="2.8" fill="#D9F99D" fill-opacity="0.7"/>
+    <!-- Dark jagged graveyard earth mound -->
+    <path d="M12,162 C44,148 80,158 100,152 C126,144 160,156 188,162 L200,200 L0,200 Z" fill="#0F170B"/>
+
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#84CC16" stroke-width="5.5"/>
+</svg>

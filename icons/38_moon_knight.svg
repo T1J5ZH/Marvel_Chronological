@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c38"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#0C111C"/>
+  <g clip-path="url(#c38)">
+
+    <!-- Subtle diagonal mummy-wrap linen texture bands -->
+    <polygon points="0,34 200,0 200,26 0,60" fill="#1C2438"/>
+    <polygon points="0,126 200,90 200,116 0,152" fill="#1C2438"/>
+    <polygon points="0,174 200,148 200,172 0,198" fill="#151B2A"/>
+    <!-- Subtle fierce white hood brow eye glint above crescent -->
+    <polygon points="74,66 96,72 90,77 74,73" fill="#E2E8F0" fill-opacity="0.85"/>
+    <polygon points="126,66 104,72 110,77 126,73" fill="#E2E8F0" fill-opacity="0.85"/>
+    <!-- Iconic sharp upturned Moon Knight chest crescent -->
+    <path d="M40,86 C40,148 160,148 160,86 C152,168 48,168 40,86 Z" fill="#FFFFFF"/>
+    <path d="M40,86 C54,132 146,132 160,86 C144,158 56,158 40,86 Z" fill="#F8FAFC"/>
+
+    <path d="M100,6 A94,94 0 0,1 100,194 Z" fill="#000000" fill-opacity="0.06"/>
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#E2E8F0" stroke-width="5.5"/>
+</svg>

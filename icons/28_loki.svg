@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c28"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#053623"/>
+  <g clip-path="url(#c28)">
+
+    <!-- Subtle inner emerald halo -->
+    <circle cx="100" cy="100" r="76" fill="#0A4F33"/>
+    <!-- Majestic symmetrical curved gilded Loki horns -->
+    <path d="M68,118 C40,104 28,68 44,32 C50,58 64,78 86,98 Z" fill="#E8BE48"/>
+    <path d="M132,118 C160,104 172,68 156,32 C150,58 136,78 114,98 Z" fill="#E8BE48"/>
+    <!-- Inner horn curve shading facets -->
+    <path d="M68,118 C52,104 42,78 44,32 C52,66 64,86 78,106 Z" fill="#BC8E1E"/>
+    <path d="M132,118 C148,104 158,78 156,32 C148,66 136,86 122,106 Z" fill="#BC8E1E"/>
+    <!-- Sleek golden V-shaped crown diadem band -->
+    <path d="M36,120 L80,96 L100,126 L120,96 L164,120 L152,138 L100,156 L48,138 Z" fill="#E8BE48"/>
+    <path d="M52,136 L100,148 L148,136 L138,144 L100,156 L62,144 Z" fill="#B88A1C"/>
+    <!-- Deep emerald nose-piece cutout -->
+    <polygon points="84,104 100,128 116,104 100,146" fill="#053623"/>
+    <!-- Crisp crown edge highlight -->
+    <path d="M74,102 L100,138 L126,102" fill="none" stroke="#FFF2AE" stroke-width="2.5" stroke-linejoin="round"/>
+
+    <path d="M100,6 A94,94 0 0,1 100,194 Z" fill="#000000" fill-opacity="0.07"/>
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#E8BE48" stroke-width="5.5"/>
+</svg>

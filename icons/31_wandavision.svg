@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c31"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#3A0A14"/>
+  <g clip-path="url(#c31)">
+
+    <!-- Rabbit-ear V antennae -->
+    <line x1="70" y1="36" x2="100" y2="64" stroke="#E2E8F0" stroke-width="5" stroke-linecap="round"/>
+    <line x1="130" y1="36" x2="100" y2="64" stroke="#E2E8F0" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="70" cy="36" r="4.5" fill="#F8FAFC"/>
+    <circle cx="130" cy="36" r="4.5" fill="#F8FAFC"/>
+    <!-- Mid-century splayed TV legs -->
+    <line x1="56" y1="148" x2="46" y2="168" stroke="#8A5A3A" stroke-width="7" stroke-linecap="round"/>
+    <line x1="144" y1="148" x2="154" y2="168" stroke="#8A5A3A" stroke-width="7" stroke-linecap="round"/>
+    <!-- Retro walnut-charcoal rounded cabinet -->
+    <rect x="30" y="62" width="140" height="88" rx="12" fill="#4B3838" stroke="#E5DDD0" stroke-width="3"/>
+    <!-- Glowing rounded CRT Chaos-Red screen -->
+    <rect x="42" y="74" width="90" height="64" rx="12" fill="#DC1E3C"/>
+    <!-- Iconic Scarlet Witch W-crown wave across screen -->
+    <path d="M50,110 L68,110 L76,90 L87,122 L98,90 L106,110 L124,110" fill="none" stroke="#FFC2CE" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Subtle retro screen glass glare -->
+    <path d="M50,84 A12,12 0 0,1 66,80" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-opacity="0.65"/>
+    <!-- Side tuning dials & speaker grille -->
+    <circle cx="151" cy="86" r="8" fill="#E5DDD0"/>
+    <line x1="151" y1="86" x2="156" y2="81" stroke="#3B2B2B" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="151" cy="108" r="8" fill="#E5DDD0"/>
+    <line x1="151" y1="108" x2="146" y2="103" stroke="#3B2B2B" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="142" y1="126" x2="160" y2="126" stroke="#1E181A" stroke-width="3" stroke-linecap="round"/>
+    <line x1="142" y1="133" x2="160" y2="133" stroke="#1E181A" stroke-width="3" stroke-linecap="round"/>
+
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#E0243C" stroke-width="5.5"/>
+</svg>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c01"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#101826"/>
+  <g clip-path="url(#c01)">
+
+    <circle cx="100" cy="100" r="82" fill="#162235" stroke="#C8D2DC" stroke-width="4.5"/>
+    <circle cx="100" cy="100" r="73" fill="none" stroke="#64748B" stroke-width="1.8"/>
+    <g fill="#E6ECF2">
+      <!-- Left wing 4 sculpted tapered feathers -->
+      <path d="M90,74 L30,58 C34,66 42,72 52,75 L88,83 Z"/>
+      <path d="M87,87 L36,78 C40,86 48,91 58,93 L86,96 Z"/>
+      <path d="M86,100 L44,96 C48,104 56,109 66,110 L86,110 Z"/>
+      <path d="M88,114 L56,114 C60,122 68,126 78,126 L90,125 Z"/>
+      <!-- Right wing 4 sculpted tapered feathers -->
+      <path d="M110,74 L170,58 C166,66 158,72 148,75 L112,83 Z"/>
+      <path d="M113,87 L164,78 C160,86 152,91 142,93 L114,96 Z"/>
+      <path d="M114,100 L156,96 C152,104 144,109 134,110 L114,110 Z"/>
+      <path d="M112,114 L144,114 C140,122 132,126 122,126 L110,125 Z"/>
+      <!-- Eagle crest head & shield dagger body -->
+      <path d="M94,54 C96,46 105,45 109,51 L115,55 L107,59 L112,84 L100,154 L88,84 L93,59 Z"/>
+    </g>
+    <path d="M100,48 L100,150" stroke="#9AA8B8" stroke-width="1.5" stroke-opacity="0.45"/>
+
+    <path d="M100,6 A94,94 0 0,1 100,194 Z" fill="#000000" fill-opacity="0.1"/>
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#CBD5E1" stroke-width="5.5"/>
+</svg>

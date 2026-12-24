@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c29"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#0B1329"/>
+  <g clip-path="url(#c29)">
+
+    <!-- Branching multiverse timeline filaments behind ? -->
+    <g fill="none" stroke="#38BDF8" stroke-linecap="round">
+      <path d="M22,112 C56,112 72,96 100,96 C128,96 144,112 178,112" stroke-width="3" stroke-opacity="0.35"/>
+      <path d="M36,142 C66,118 82,100 100,96 C124,90 144,68 168,48" stroke-width="3" stroke-opacity="0.55"/>
+      <path d="M32,58 C56,78 76,92 100,96 C124,100 144,122 164,148" stroke-width="3" stroke-opacity="0.55"/>
+    </g>
+    <!-- Custom sculpted geometric question mark path (NO system text!) -->
+    <path d="M68,70 C68,46 84,36 104,36 C126,36 138,50 138,69 C138,88 122,96 112,104 C106,109 104,114 104,124 L92,124 C92,108 96,99 106,91 C116,84 122,78 122,68 C122,56 114,50 102,50 C88,50 84,58 84,70 Z" fill="#F1F5F9" stroke="#0B1329" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Diamond cosmic star dot for question mark -->
+    <polygon points="98,134 110,148 98,162 86,148" fill="#38BDF8"/>
+    <polygon points="98,140 104,148 98,156 92,148" fill="#FFFFFF"/>
+
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#38BDF8" stroke-width="5.5"/>
+</svg>

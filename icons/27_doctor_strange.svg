@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <clipPath id="c27"><circle cx="100" cy="100" r="94"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#160E2E"/>
+  <g clip-path="url(#c27)">
+
+    <!-- Subtle mystic Sanctum/mandala outer glow ring -->
+    <circle cx="100" cy="100" r="80" fill="none" stroke="#EAB93E" stroke-width="2" stroke-opacity="0.35"/>
+    <!-- Sculpted gold Eye of Agamotto medallion rim + side lugs -->
+    <path d="M16,100 L30,88 L30,112 Z" fill="#CFA128"/>
+    <path d="M184,100 L170,88 L170,112 Z" fill="#CFA128"/>
+    <circle cx="100" cy="100" r="68" fill="#1F1340" stroke="#EAB93E" stroke-width="9"/>
+    <circle cx="100" cy="100" r="57" fill="none" stroke="#A67A14" stroke-width="2.5"/>
+    <!-- Iconic almond-shaped golden eyelids -->
+    <path d="M36,100 C66,64 134,64 164,100 C134,136 66,136 36,100 Z" fill="#0B2E1E" stroke="#F5CA52" stroke-width="7" stroke-linejoin="round"/>
+    <!-- Luminous emerald Time Stone iris -->
+    <circle cx="100" cy="100" r="24" fill="#10B981"/>
+    <circle cx="100" cy="100" r="17" fill="#34D399"/>
+    <!-- Glowing diamond pupil core -->
+    <polygon points="100,84 108,100 100,116 92,100" fill="#ECFDF5"/>
+    <circle cx="94" cy="92" r="3" fill="#FFFFFF"/>
+
+    <path d="M100,6 A94,94 0 0,1 100,194 Z" fill="#000000" fill-opacity="0.06"/>
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#EAB93E" stroke-width="5.5"/>
+</svg>
