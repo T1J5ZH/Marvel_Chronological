@@ -98,8 +98,10 @@ function render(){
  $("#log").replaceChildren(...h.map(e=>{const r=el("div",e.m,"log");r.append(el("br"),el("small",fmt(e.at)));return r}));
  if(!h.length)$("#log").append(el("p","Jelölj meg egy címet, és itt megjelenik.","m"));
 }
-[["","Mind"],["none","Még nem láttam"],["prog","Folyamatban"],["done","Láttam"]].forEach(([v,x],k)=>{const b=btn(x,()=>{filter=v;[...$("#chips").children].forEach(c=>c.classList.toggle("on",c===b));render()},k?"":"on");$("#chips").append(b)});
-[["","Minden típus"],["film","Filmek"],["series","Sorozatok"],["special","Speciális"]].forEach(([v,x],k)=>{const b=btn(x,()=>{kind=v;[...$("#types").children].forEach(c=>c.classList.toggle("on",c===b));render()},k?"":"on");$("#types").append(b)});
+$("#status").onchange=e=>{filter=e.target.value;render()};
+$("#type").onchange=e=>{kind=e.target.value;render()};
+// a böngésző visszaállíthatja a korábbi választást, a szűrő kövesse
+filter=$("#status").value;kind=$("#type").value;
 ["Lista","Napló","Mentés"].forEach((x,k)=>{const b=btn(x,()=>{[0,1,2].forEach(j=>$("#v"+j).hidden=j!==k);[...$("nav").children].forEach(c=>c.classList.toggle("on",c===b));scrollTo(0,0)},k?"":"on");$("nav").append(b)});
 $("#q").oninput=render;
 $("#exp").onclick=async()=>{
